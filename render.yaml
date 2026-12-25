@@ -3,6 +3,7 @@ services:
     name: student-registration
     runtime: docker
     plan: free
+    region: singapore
     dockerfilePath: ./Dockerfile
     healthCheckPath: /
     autoDeployTrigger: commit
