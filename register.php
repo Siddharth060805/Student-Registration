@@ -20,7 +20,7 @@ $address = trim((string)($_POST["address"] ?? ""));
 $terms = isset($_POST["terms"]);
 
 $errors = [];
-if (!preg_match("/^[\\p{L}\\s.'-]{3,}$/u", $fullName)) $errors[] = "Please enter a valid full name.";
+if (!preg_match("/^[\p{L}\s.'-]{3,}$/u", $fullName)) $errors[] = "Please enter a valid full name.";
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) $errors[] = "Please enter a valid email address.";
 if (!preg_match("/^[0-9]{10}$/", $phone)) $errors[] = "Phone number must contain exactly 10 digits.";
 if ($dob === "" || strtotime($dob) === false || strtotime($dob) > time()) $errors[] = "Please enter a valid date of birth.";
