@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Online Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+<header><nav class="navbar"><a class="site-title" href="index.html">Student Registration</a><ul class="nav-links"><li><a class="active" href="index.html">Home</a></li><li><a href="#registration">Register</a></li></ul></nav></header>
+<main class="container">
+<section class="hero"><h1>Student Online Registration</h1><p>Complete the form below to submit your student registration details.</p></section>
+<section class="form-card" id="registration"><h2>Registration Form</h2>
+<form id="registrationForm" action="register.php" method="POST" novalidate>
+<div class="form-grid">
+<div class="form-group"><label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" required placeholder="Enter your full name"></div>
+<div class="form-group"><label for="email">Email Address</label><input id="email" name="email" type="email" required placeholder="Enter your email"></div>
+<div class="form-group"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" required placeholder="10-digit phone number"></div>
+<div class="form-group"><label for="dob">Date of Birth</label><input id="dob" name="dob" type="date" required></div>
+<div class="form-group"><label for="gender">Gender</label><select id="gender" name="gender" required><option value="">Select gender</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select></div>
+<div class="form-group"><label for="course">Course</label><select id="course" name="course" required><option value="">Select course</option><option>B.E. / B.Tech</option><option>BCA</option><option>B.Sc.</option><option>BBA</option><option>Other</option></select></div>
+<div class="form-group"><label for="year">Year of Study</label><select id="year" name="year" required><option value="">Select year</option><option>First Year</option><option>Second Year</option><option>Third Year</option><option>Fourth Year</option></select></div>
+<div class="form-group"><label for="city">City</label><input id="city" name="city" type="text" required placeholder="Enter your city"></div>
+<div class="form-group full-width"><label for="address">Address</label><textarea id="address" name="address" rows="3" required placeholder="Enter your address"></textarea></div>
+</div>
+<label class="terms"><input type="checkbox" name="terms" required> I confirm that the information provided is correct.</label>
+<p id="formMessage" class="form-message" role="alert"></p>
+<button class="submit-button" type="submit">Submit Registration</button>
+</form></section></main>
+<footer><p>© 2026 Student Online Registration | Web Technology Assignment</p></footer>
+</body></html>
